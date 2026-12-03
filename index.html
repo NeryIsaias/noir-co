@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noir & Co. | Perfumería de Autor y Decants</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN SEMÁNTICA -->
+  <header id="main-header">
+    <div class="container header-content">
+      <a href="#inicio" class="logo">NOIR <span>&</span> CO.</a>
+      <nav aria-label="Menú principal">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#acerca">Acerca del Negocio</a></li>
+          <li><a href="#mision">Misión</a></li>
+          <li><a href="#vision">Visión</a></li>
+          <li><a href="#servicios">Productos y Servicios</a></li>
+          <li><a href="#tienda">Tienda Virtual</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="btn-abrir-auth" class="btn-outline" type="button">Iniciar Sesión</button>
+        <button id="btn-abrir-crm" class="btn-outline" type="button">Panel CRM</button>
+        <button id="btn-abrir-carrito" class="btn-gold" type="button">
+          Canasta (<span id="contador-carrito">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INICIO (HOME) -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">ALTA PERFUMERÍA & DECANTS CERTIFICADOS</p>
+          <h1>Descubre tu firma olfativa antes de invertir en la botella.</h1>
+          <p class="subtitle">
+            Fragancias 100% originales de diseñador y perfumería árabe en botellas selladas o decants de vidrio de 5 ml y 10 ml.
+          </p>
+          <div class="hero-cta">
+            <a href="#tienda" class="btn-gold">Explorar Tienda Virtual</a>
+            <a href="#servicios" class="btn-outline">Conocer Decants</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Ecosistema Noir & Co.</h3>
+          <ul>
+            <li>✔ 100% Autenticidad Garantizada</li>
+            <li>✔ Decants extraídos al momento (5 ml / 10 ml)</li>
+            <li>✔ Envío rápido a todo México</li>
+            <li>✔ Seguimiento personalizado de aromas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ACERCA DEL NEGOCIO -->
+    <section id="acerca" class="section-dark">
+      <div class="container">
+        <h2 class="section-title">Acerca del Negocio</h2>
+        <p class="section-desc">
+          <strong>Noir & Co.</strong> nace en Ciudad de México para resolver un problema común entre los amantes de la perfumería: gastar miles de pesos a ciegas en una botella sin saber cómo evoluciona en tu piel. Conectamos un catálogo digital transparente con presentaciones fraccionadas (<em>decants</em>) y botellas selladas, respaldado por un sistema inteligente que recuerda tus notas favoritas.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. MISIÓN Y 4. VISIÓN -->
+    <section id="mision-vision" class="section-alt">
+      <div class="container two-col-grid">
+        <article id="mision" class="info-box">
+          <h2>Misión</h2>
+          <p>
+            Ofrecer perfumes 100% originales y decants certificados a precios justos, brindando una plataforma digital rápida, clara y segura donde cualquier persona pueda descubrir y comprar su fragancia ideal sin complicaciones.
+          </p>
+        </article>
+        <article id="vision" class="info-box">
+          <h2>Visión</h2>
+          <p>
+            Posicionarse en un plazo de tres años como una de las tiendas digitales de perfumería y decants más confiables en México, destacando por la autenticidad de su catálogo y una experiencia de compra personalizada mediante tecnología web y seguimiento CRM.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. PRODUCTOS Y SERVICIOS -->
+    <section id="servicios" class="section-dark">
+      <div class="container">
+        <h2 class="section-title">Productos y Servicios</h2>
+        <div class="three-col-grid">
+          <div class="service-card">
+            <h3>Botellas Selladas</h3>
+            <p>Presentaciones originales de 100 ml y 125 ml de casas de diseñador y perfumería árabe contemporánea.</p>
+          </div>
+          <div class="service-card">
+            <h3>Decants (5 ml y 10 ml)</h3>
+            <p>Atomizadores de vidrio recargables extraídos directamente del frasco original para probar duración y proyección.</p>
+          </div>
+          <div class="service-card">
+            <h3>Asesoría Olfativa</h3>
+            <p>Recomendaciones personalizadas según clima, ocasión de uso y familia olfativa preferida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TIENDA VIRTUAL (E-COMMERCE) -->
+    <section id="tienda" class="section-alt">
+      <div class="container">
+        <div class="store-header">
+          <div>
+            <h2 class="section-title">Tienda Virtual</h2>
+            <p class="section-desc">Selecciona tu fragancia y agrégala a la canasta.</p>
+          </div>
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filtro="todos" type="button">Todos</button>
+            <button class="filter-btn" data-filtro="Botella" type="button">Botellas (100 ml)</button>
+            <button class="filter-btn" data-filtro="Decant" type="button">Decants (5 ml / 10 ml)</button>
+          </div>
+        </div>
+
+        <!-- Barra de estado de usuario logueado -->
+        <div id="user-status-bar" class="user-bar hidden">
+          <span>Bienvenido, <strong id="user-name-display">Cliente</strong></span>
+          <div>
+            <button id="btn-ver-perfil" class="btn-small" type="button">Mi Perfil e Historial</button>
+            <button id="btn-cerrar-sesion" class="btn-small btn-danger" type="button">Salir</button>
+          </div>
+        </div>
+
+        <!-- Contenedor dinámico de productos (JS) -->
+        <div id="catalogo-productos" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACTO Y 8. UBICACIÓN -->
+    <section id="contacto-ubicacion" class="section-dark">
+      <div class="container two-col-grid">
+        <div id="contacto" class="info-box">
+          <h2>Contacto y Asesoría</h2>
+          <p>¿Buscas una fragancia en especial? Envíanos un mensaje y te registramos en nuestro sistema de atención.</p>
+          <form id="form-contacto" class="styled-form">
+            <label for="contacto-nombre">Nombre completo</label>
+            <input type="text" id="contacto-nombre" required placeholder="Ej. Nery Hernández" />
+
+            <label for="contacto-correo">Correo electrónico</label>
+            <input type="email" id="contacto-correo" required placeholder="correo@ejemplo.com" />
+
+            <label for="contacto-mensaje">¿Qué aroma o decant buscas?</label>
+            <textarea id="contacto-mensaje" rows="3" required placeholder="Ej. Busco decant de Sauvage Elixir o Le Beau..."></textarea>
+
+            <button type="submit" class="btn-gold">Enviar Consulta al CRM</button>
+          </form>
+        </div>
+
+        <div id="ubicacion" class="info-box">
+          <h2>Ubicación</h2>
+          <p><strong>Showroom & Punto de Entrega (Pickup):</strong></p>
+          <p>Calz. Ermita Iztapalapa 1863, Los Ángeles, Iztapalapa, 09830 Ciudad de México, CDMX.</p>
+          <p><strong>Horario:</strong> Lunes a Viernes de 10:00 a 19:00 hrs.</p>
+          <div class="map-placeholder">
+            <iframe
+              title="Ubicación Noir & Co. CDMX"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-99.075%2C19.345%2C-99.055%2C19.360&layer=mapnik"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer id="main-footer">
+    <div class="container footer-content">
+      <p>© 2026 Noir & Co. Perfumería y Decants. Todos los derechos reservados.</p>
+      <p>Proyecto Arquitectura Empresarial — TOGAF & Zachman | Hernandez Reyes Nery Isaías</p>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: CANASTA DE COMPRAS Y PAGO -->
+  <div id="modal-carrito" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Tu Canasta de Compras</h3>
+        <button class="close-modal" data-close="modal-carrito" type="button">×</button>
+      </div>
+      <div id="lista-carrito" class="cart-items"></div>
+      <div class="cart-summary">
+        <p>Total a pagar: <strong id="total-carrito">$0.00 MXN</strong></p>
+        <div id="seccion-pago">
+          <h4>Simulación de Pago</h4>
+          <select id="metodo-pago">
+            <option value="Tarjeta de Crédito / Débito">Tarjeta de Crédito / Débito</option>
+            <option value="Transferencia SPEI">Transferencia SPEI</option>
+            <option value="PayPal">PayPal</option>
+          </select>
+          <input type="text" id="numero-tarjeta" placeholder="Número de tarjeta (16 dígitos)" maxlength="16" />
+          <button id="btn-confirmar-compra" class="btn-gold full-width" type="button">Confirmar Compra y Pagar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: GESTIÓN DE USUARIOS (LOGIN / REGISTRO / PERFIL E HISTORIAL) -->
+  <div id="modal-auth" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="auth-modal-title">Acceso de Cliente</h3>
+        <button class="close-modal" data-close="modal-auth" type="button">×</button>
+      </div>
+
+      <!-- Formulario Login / Registro -->
+      <div id="auth-forms-container">
+        <div class="tabs">
+          <button id="tab-login" class="tab-btn active" type="button">Iniciar Sesión</button>
+          <button id="tab-registro" class="tab-btn" type="button">Registrarse</button>
+        </div>
+
+        <form id="form-login" class="styled-form">
+          <label for="login-correo">Correo</label>
+          <input type="email" id="login-correo" required placeholder="tu@correo.com" />
+          <label for="login-pass">Contraseña</label>
+          <input type="password" id="login-pass" required placeholder="******" />
+          <button type="submit" class="btn-gold full-width">Entrar</button>
+        </form>
+
+        <form id="form-registro" class="styled-form hidden">
+          <label for="reg-nombre">Nombre completo</label>
+          <input type="text" id="reg-nombre" required placeholder="Tu nombre" />
+          <label for="reg-correo">Correo</label>
+          <input type="email" id="reg-correo" required placeholder="tu@correo.com" />
+          <label for="reg-pass">Contraseña</label>
+          <input type="password" id="reg-pass" required placeholder="Crea una contraseña" />
+          <button type="submit" class="btn-gold full-width">Crear Cuenta</button>
+        </form>
+      </div>
+
+      <!-- Perfil e Historial de Pedidos -->
+      <div id="perfil-container" class="hidden">
+        <form id="form-perfil" class="styled-form">
+          <label for="perfil-nombre">Actualizar Nombre</label>
+          <input type="text" id="perfil-nombre" required />
+          <label for="perfil-notas">Notas Olfativas Favoritas</label>
+          <input type="text" id="perfil-notas" placeholder="Ej. Amaderado, Vainilla, Cítrico" />
+          <button type="submit" class="btn-outline">Guardar Cambios</button>
+        </form>
+        <h4>Historial de Compras</h4>
+        <div id="historial-pedidos" class="orders-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: PANEL CRM SINCRONIZADO -->
+  <div id="modal-crm" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content modal-large">
+      <div class="modal-header">
+        <h3>Plataforma CRM — Noir & Co. (Sincronización en Vivo)</h3>
+        <button class="close-modal" data-close="modal-crm" type="button">×</button>
+      </div>
+      <p class="subtitle">Leads y clientes sincronizados automáticamente desde el formulario de contacto y compras de la Tienda Virtual.</p>
+      <div id="tabla-crm-container"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
